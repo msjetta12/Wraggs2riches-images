@@ -13,19 +13,22 @@
 </head>
 <body data-page="home">
 
-<div class="announce">Complimentary access to the <strong>Wraggs2Riches™ welcome library</strong> with every new membership</div>
+<div class="announce">Discover. Create. Grow. Refuse to Shrink.</div>
 
 <header class="hdr">
   <div class="hdr-inner">
     <a class="brand" href="index.html" aria-label="Wraggs2Riches Digital Market home">
       <span class="brand-mark" aria-hidden="true">W</span>
-      <span class="brand-txt">
-        <span class="brand-name">Wraggs2Riches™</span>
-        <span class="brand-sub">Digital Market</span>
-      </span>
+      <span class="brand-txt"><span class="brand-name">Wraggs2Riches™</span><span class="brand-sub">Digital Market</span></span>
     </a>
     <nav class="hdr-nav" aria-label="Primary"></nav>
     <div class="hdr-actions">
+      <button class="icon-btn" type="button" data-open-search aria-label="Search products">
+        <span aria-hidden="true">⌕</span><span class="icon-label">Search</span>
+      </button>
+      <button class="icon-btn" type="button" data-open-account aria-label="Your account">
+        <span aria-hidden="true">◯</span><span class="icon-label">Account</span>
+      </button>
       <button class="icon-btn" type="button" data-open-cart aria-label="Open shopping bag">
         Bag <span class="cart-count" data-empty="true">0</span>
       </button>
@@ -36,15 +39,16 @@
 
 <main>
 
-  <!-- ================= HERO ================= -->
+  <!-- 2. HERO -->
   <section class="hero" style="--hero:url('https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/01-Homepage.jpg')">
     <div class="hero-inner">
       <p class="eyebrow on-dark">Est. for the ambitious</p>
       <h1>The digital market for women who <em>refuse to shrink</em>.</h1>
-      <p class="lede">Templates, AI creator tools, courses, memberships and educator resources — curated under one gilded roof and delivered the moment you decide.</p>
+      <p class="lede">Discover powerful digital resources, innovative AI tools, transformative learning experiences, fashion inspiration and professional services designed to help you build confidently, grow intentionally and create lasting impact.</p>
       <div class="hero-cta">
-        <a class="btn btn-gold" href="#collections">Explore the market</a>
-        <a class="btn btn-ghost-light" href="community-memberships.html">Join the collective</a>
+        <a class="btn btn-gold" href="#collections">Shop the Collections</a>
+        <a class="btn btn-ghost-light" href="#ai-demo">Try an AI Tool</a>
+        <a class="btn btn-ghost-light" href="free-resources.html">Explore Free Resources</a>
       </div>
       <dl class="hero-meta">
         <div><dt>Collections</dt><dd>Eight curated houses</dd></div>
@@ -55,202 +59,226 @@
     <span class="hero-scroll" aria-hidden="true">Scroll</span>
   </section>
 
-  <!-- ================= STRIP ================= -->
-  <section class="section--tight section--ivory2">
-    <div class="wrap center">
-      <p class="eyebrow is-centered" style="margin-bottom:0">Digital tools · Training · Templates · Resources · And more</p>
+  <!-- 3. FEATURED PRODUCTS -->
+  <section class="section section--ivory" id="featured">
+    <div class="wrap">
+      <div class="section-head is-centered">
+        <p class="eyebrow is-centered">Featured</p>
+        <h2>Discover Your Next Favorite Resource</h2>
+        <p class="lede">Hand-picked from across the house. Every item links to its collection and adds to one shared bag.</p>
+      </div>
+      <div class="grid grid-3" data-featured="3"></div>
+      <div class="center mt-3">
+        <a class="btn btn-dark" href="#collections">Browse all collections</a>
+      </div>
     </div>
   </section>
 
-  <!-- ================= COLLECTIONS ================= -->
-  <section class="section section--ivory" id="collections">
+  <!-- 4. EIGHT COLLECTIONS -->
+  <section class="section section--ivory2" id="collections">
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">The House</p>
-        <h2>Eight collections. One standard.</h2>
+        <h2>Explore our eight collections</h2>
         <p class="lede">Every room in the market is built for a different ambition — but all of them are held to the same finish.</p>
       </div>
 
       <div class="grid grid-3">
-
         <article class="product">
-          <div class="product-media"><img src="https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/02-Digital-Market.jpg" alt="Wraggs2Riches Digital Market entrance" loading="lazy"></div>
-          <div class="product-body">
-            <h3>Digital Products</h3>
-            <p>Templates, planners, toolkits, bundles and e-books — ready to download and put to work.</p>
-            <div class="product-foot"><span class="eyebrow" style="margin:0">Collection 01</span><a class="btn btn-ghost btn-sm" href="digital-products.html">Enter</a></div>
-          </div>
+          <div class="product-media"><img src="https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/02-Digital-Market.jpg" alt="Digital Products collection" loading="lazy"></div>
+          <div class="product-body"><h3>Digital Products</h3><p>Templates, planners, toolkits and e-books — ready to download and put to work.</p>
+            <div class="product-foot"><span class="eyebrow" style="margin:0">Collection 01</span><a class="btn btn-ghost btn-sm" href="digital-products.html">Enter</a></div></div>
         </article>
-
         <article class="product">
-          <div class="product-media"><img src="https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/03-AI-Creator-Lab.jpg" alt="W2R AI Creator Lab" loading="lazy"></div>
-          <div class="product-body">
-            <h3>AI Creator Tools</h3>
-            <p>Prompt generators, AI twin studio, image and video creators, content calendars and brand kits.</p>
-            <div class="product-foot"><span class="eyebrow" style="margin:0">Collection 02</span><a class="btn btn-ghost btn-sm" href="ai-creator-tools.html">Enter</a></div>
-          </div>
+          <div class="product-media"><img src="https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/03-AI-Creator-Lab.jpg" alt="AI Creator Tools collection" loading="lazy"></div>
+          <div class="product-body"><h3>AI Creator Tools</h3><p>Prompt libraries, brand kits and content systems built to make you faster.</p>
+            <div class="product-foot"><span class="eyebrow" style="margin:0">Collection 02</span><a class="btn btn-ghost btn-sm" href="ai-creator-tools.html">Enter</a></div></div>
         </article>
-
         <article class="product">
-          <div class="product-media"><img src="https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/04-W2R-Academy.jpg" alt="W2R Academy" loading="lazy"></div>
-          <div class="product-body">
-            <h3>Online Courses</h3>
-            <p>Learn, build, grow, scale — structured courses, workshops and training at your own pace.</p>
-            <div class="product-foot"><span class="eyebrow" style="margin:0">Collection 03</span><a class="btn btn-ghost btn-sm" href="online-courses.html">Enter</a></div>
-          </div>
+          <div class="product-media"><img src="https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/04-W2R-Academy.jpg" alt="Online Courses collection" loading="lazy"></div>
+          <div class="product-body"><h3>Online Courses</h3><p>Learn, build, grow, scale — structured courses and workshops at your own pace.</p>
+            <div class="product-foot"><span class="eyebrow" style="margin:0">Collection 03</span><a class="btn btn-ghost btn-sm" href="online-courses.html">Enter</a></div></div>
         </article>
-
         <article class="product">
-          <div class="product-media"><img src="https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/05-W2R-Collective.jpg" alt="W2R Collective community" loading="lazy"></div>
-          <div class="product-body">
-            <h3>Community Memberships</h3>
-            <p>The W2R Collective — a room of women building out loud, with resources that keep pace.</p>
-            <div class="product-foot"><span class="eyebrow" style="margin:0">Collection 04</span><a class="btn btn-ghost btn-sm" href="community-memberships.html">Enter</a></div>
-          </div>
+          <div class="product-media"><img src="https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/05-W2R-Collective.jpg" alt="Community Memberships collection" loading="lazy"></div>
+          <div class="product-body"><h3>Community Memberships</h3><p>The W2R Collective — a room of women building out loud.</p>
+            <div class="product-foot"><span class="eyebrow" style="margin:0">Collection 04</span><a class="btn btn-ghost btn-sm" href="community-memberships.html">Enter</a></div></div>
         </article>
-
         <article class="product">
-          <div class="product-media"><img src="https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/06-Refuse-To-Shrink.jpg" alt="Refuse To Shrink fashion and confidence" loading="lazy"></div>
-          <div class="product-body">
-            <h3>Fashion &amp; Confidence</h3>
-            <p>Refuse To Shrink™ — style, presence and the quiet confidence to take up your space.</p>
-            <div class="product-foot"><span class="eyebrow" style="margin:0">Collection 05</span><a class="btn btn-ghost btn-sm" href="fashion-confidence.html">Enter</a></div>
-          </div>
+          <div class="product-media"><img src="https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/06-Refuse-To-Shrink.jpg" alt="Fashion and Confidence collection" loading="lazy"></div>
+          <div class="product-body"><h3>Fashion &amp; Confidence</h3><p>Refuse To Shrink™ — style, presence and quiet confidence.</p>
+            <div class="product-foot"><span class="eyebrow" style="margin:0">Collection 05</span><a class="btn btn-ghost btn-sm" href="fashion-confidence.html">Enter</a></div></div>
         </article>
-
         <article class="product">
-          <div class="product-media"><img src="https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/07-The-Educator-Kit.jpg" alt="The Educator Kit" loading="lazy"></div>
-          <div class="product-body">
-            <h3>Educator Resources</h3>
-            <p>The Educator Kit — classroom-ready materials for the people who teach the next room.</p>
-            <div class="product-foot"><span class="eyebrow" style="margin:0">Collection 06</span><a class="btn btn-ghost btn-sm" href="educator-resources.html">Enter</a></div>
-          </div>
+          <div class="product-media"><img src="https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/07-The-Educator-Kit.jpg" alt="Educator Resources collection" loading="lazy"></div>
+          <div class="product-body"><h3>Educator Resources</h3><p>The Educator Kit — classroom-ready materials for the people who teach.</p>
+            <div class="product-foot"><span class="eyebrow" style="margin:0">Collection 06</span><a class="btn btn-ghost btn-sm" href="educator-resources.html">Enter</a></div></div>
         </article>
-
         <article class="product">
-          <div class="product-media"><img src="https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/08-W2R-Vault.jpg" alt="Premium bundles" loading="lazy"></div>
-          <div class="product-body">
-            <h3>Premium Bundles</h3>
-            <p>Exclusive, limited collections that gather the best of the house into a single key.</p>
-            <div class="product-foot"><span class="eyebrow" style="margin:0">Collection 07</span><a class="btn btn-ghost btn-sm" href="premium-bundles.html">Enter</a></div>
-          </div>
+          <div class="product-media"><img src="https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/08-W2R-Vault.jpg" alt="Premium Bundles collection" loading="lazy"></div>
+          <div class="product-body"><h3>Premium Bundles</h3><p>The W2R Vault — exclusive, limited collections behind a single key.</p>
+            <div class="product-foot"><span class="eyebrow" style="margin:0">Collection 07</span><a class="btn btn-ghost btn-sm" href="premium-bundles.html">Enter</a></div></div>
         </article>
-
         <article class="product">
-          <div class="product-media"><img src="https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/09-W2R-Executive-Suite.jpg" alt="Professional booking services" loading="lazy"></div>
-          <div class="product-body">
-            <h3>Booking Services</h3>
-            <p>Professional sessions by appointment — strategy, styling, speaking and creative direction.</p>
-            <div class="product-foot"><span class="eyebrow" style="margin:0">Collection 08</span><a class="btn btn-ghost btn-sm" href="booking.html">Enter</a></div>
-          </div>
+          <div class="product-media"><img src="https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/09-W2R-Executive-Suite.jpg" alt="Booking Services collection" loading="lazy"></div>
+          <div class="product-body"><h3>Booking Services</h3><p>The W2R Executive Suite — professional sessions by appointment.</p>
+            <div class="product-foot"><span class="eyebrow" style="margin:0">Collection 08</span><a class="btn btn-ghost btn-sm" href="booking.html">Enter</a></div></div>
         </article>
-
       </div>
     </div>
   </section>
 
-  <!-- ================= SPLIT ================= -->
-  <section class="section section--ivory2">
-    <div class="wrap">
-      <div class="split">
-        <div class="split-media">
-          <img src="https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/02-Digital-Market.jpg" alt="The Wraggs2Riches Digital Market hall" loading="lazy">
-        </div>
-        <div>
-          <p class="eyebrow">A point of view</p>
-          <h2>Not another marketplace. A standard.</h2>
-          <p class="lede">Wraggs2Riches™ was built on a simple refusal — the refusal to shrink. Every product in this house is chosen for one reason: it moves you forward.</p>
-          <ul class="ticks">
-            <li>Curated, not catalogued — each collection is edited by hand</li>
-            <li>Built for real use — templates and tools you can open and act on</li>
-            <li>One account, one bag, one secure checkout across the whole market</li>
-            <li>Digital delivery, so nothing waits on a warehouse</li>
-          </ul>
-          <div class="hero-cta" style="margin-top:2rem">
-            <a class="btn btn-dark" href="#collections">Browse the collections</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= NEW ARRIVALS (catalog-driven) ================= -->
-  <section class="section section--ivory">
-    <div class="wrap">
-      <div class="section-head is-centered">
-        <p class="eyebrow is-centered">The market floor</p>
-        <h2>New arrivals</h2>
-        <p class="lede">The newest pieces from across the house, gathered in one place.</p>
-      </div>
-      <div class="grid grid-3" data-catalog="digital-products"></div>
-    </div>
-  </section>
-
-  <!-- ================= HOW IT WORKS ================= -->
-  <section class="section section--dark">
+  <!-- 5. AI TOOL DEMONSTRATION -->
+  <section class="section ai-demo" id="ai-demo">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow on-dark">The experience</p>
-        <h2>From browsing to yours, in three steps.</h2>
+        <p class="eyebrow on-dark">The AI Creator Lab</p>
+        <h2 style="color:var(--ivory-50)">Try a tool, right here.</h2>
+        <p class="lede on-dark">Choose what you need and the Lab will compose a ready-to-use creative prompt. Copy it into your AI tool of choice — or take it into the full Lab.</p>
       </div>
-      <div class="steps">
-        <div class="step">
-          <h3>Choose your collection</h3>
-          <p>Eight houses, each built around a different ambition. Start wherever you are.</p>
-        </div>
-        <div class="step">
-          <h3>Add to your bag</h3>
-          <p>One bag across the entire market. Adjust quantities, remove anything, whenever you like.</p>
-        </div>
-        <div class="step">
-          <h3>Check out securely</h3>
-          <p>An encrypted checkout, then your digital pieces are yours to download and use.</p>
+
+      <div class="ai-demo-grid">
+        <form class="ai-form" id="aiForm" novalidate>
+          <div class="field">
+            <label for="ai-goal">What are you creating?</label>
+            <select id="ai-goal">
+              <option value="a social media caption">A social media caption</option>
+              <option value="a product description">A product description</option>
+              <option value="an email to my list">An email to my list</option>
+              <option value="a lesson plan">A lesson plan</option>
+              <option value="a brand story">A brand story</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="ai-tone">Tone</label>
+            <select id="ai-tone">
+              <option value="warm and confident">Warm and confident</option>
+              <option value="bold and direct">Bold and direct</option>
+              <option value="elegant and editorial">Elegant and editorial</option>
+              <option value="playful and bright">Playful and bright</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="ai-audience">Audience</label>
+            <input id="ai-audience" type="text" placeholder="e.g. women building their first business" value="women building their first business">
+          </div>
+          <button class="btn btn-gold" type="submit">Generate my prompt</button>
+        </form>
+
+        <div>
+          <div class="ai-output" id="aiOutput" aria-live="polite">Choose your options and press <strong>Generate my prompt</strong> — your ready-to-use prompt will appear here.</div>
+          <div class="ai-actions">
+            <button class="btn btn-ghost-light btn-sm" type="button" id="aiCopy">Copy prompt</button>
+            <a class="btn btn-ghost-light btn-sm" href="ai-creator-tools.html">Open the full Lab</a>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ================= QUOTE ================= -->
-  <section class="section section--dark" style="padding-top:0">
+  <!-- 6. MEET THE FOUNDER -->
+  <section class="section section--ivory" id="founder">
     <div class="wrap">
-      <hr class="rule" style="margin-bottom:clamp(48px,7vw,88px)">
-      <div class="quote">
-        <blockquote>“Refuse to shrink. Take up the room you were given — then build a bigger one.”</blockquote>
-        <cite>Wraggs2Riches™</cite>
+      <div class="founder-grid">
+        <div class="founder-media">
+          <img src="https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/founder.jpg"
+               alt="Dr. Jetta Wraggs, founder of Wraggs2Riches"
+               loading="lazy" onerror="this.style.display='none'">
+        </div>
+        <div>
+          <p class="eyebrow">Meet the founder</p>
+          <h2>Dr. Jetta Wraggs</h2>
+          <p class="lede">An educational leader, entrepreneur, digital creator and founder of Wraggs2Riches™. She understands the power of turning knowledge, creativity and lived experience into meaningful opportunity.</p>
+          <p class="lede">Wraggs2Riches™ was created from a belief that women should never have to shrink their dreams, their voices, their confidence or their potential to fit into someone else's expectations.</p>
+          <p class="founder-sig">“You don't have to become someone else to build something extraordinary.”</p>
+          <div class="hero-cta" style="margin-top:1.8rem">
+            <a class="btn btn-dark" href="about.html">Read her story</a>
+            <a class="btn btn-ghost" href="booking.html">Work With Dr. Jetta</a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- ================= NOTIFY ================= -->
-  <section class="section section--ivory2" id="notify">
+  <!-- 7. COLLECTIVE INVITATION -->
+  <section class="section section--dark">
     <div class="wrap">
       <div class="split">
+        <div class="split-media"><img src="https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/05-W2R-Collective.jpg" alt="The W2R Collective" loading="lazy"></div>
         <div>
-          <p class="eyebrow">The list</p>
-          <h2>Be first through the door.</h2>
-          <p class="lede">New collections, restocks and member-only releases — sent before they reach the market floor.</p>
-        </div>
-        <div>
-          <form class="subscribe" data-notify-form novalidate>
-            <label class="sr-only" for="notify-email">Email address</label>
-            <input id="notify-email" type="email" name="email" placeholder="Your email address" required>
-            <button class="btn btn-gold" type="submit">Join the list</button>
-          </form>
-          <p class="form-note" data-notify-msg hidden></p>
-          <p class="form-note">No noise. Unsubscribe at any time.</p>
+          <p class="eyebrow on-dark">An invitation</p>
+          <h2>You were never meant to build alone.</h2>
+          <p class="lede">The Wraggs2Riches Collective is a private room of women who create, build and grow together — with the resources, accountability and introductions that turn ideas into outcomes.</p>
+          <ul class="ticks">
+            <li>Private community access from the day you join</li>
+            <li>Member-only events and live sessions</li>
+            <li>Collaboration and networking opportunities</li>
+            <li>Complimentary access to the W2R welcome library</li>
+          </ul>
+          <div class="hero-cta" style="margin-top:2rem">
+            <a class="btn btn-gold" href="community-memberships.html">Join the Collective</a>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ================= CTA ================= -->
+  <!-- 8. FREE P5 STARTER GUIDE -->
+  <section class="section section--ivory2" id="p5-guide">
+    <div class="wrap">
+      <div class="guide-card">
+        <div>
+          <span class="guide-badge">Free download</span>
+          <h2>The P5 Starter Guide</h2>
+          <p class="lede">The Wraggs2Riches P5 Framework, written out in full — Pain, Purpose, Profit, Position, Pour — with the questions that move you from one to the next.</p>
+          <div class="p5">
+            <div class="p5-step"><span class="n">01</span><h4>Pain</h4><p>Pain taught me.</p></div>
+            <div class="p5-step"><span class="n">02</span><h4>Purpose</h4><p>Purpose called me.</p></div>
+            <div class="p5-step"><span class="n">03</span><h4>Profit</h4><p>Profit resourced me.</p></div>
+            <div class="p5-step"><span class="n">04</span><h4>Position</h4><p>Position expanded me.</p></div>
+            <div class="p5-step"><span class="n">05</span><h4>Pour</h4><p>And now, I POUR.</p></div>
+          </div>
+        </div>
+        <div>
+          <form data-notify-form novalidate>
+            <div class="field">
+              <label for="p5-name">First name</label>
+              <input id="p5-name" name="name" type="text" autocomplete="given-name" placeholder="Your first name">
+            </div>
+            <div class="field">
+              <label for="p5-email">Email</label>
+              <input id="p5-email" name="email" type="email" autocomplete="email" placeholder="Your email address" required>
+            </div>
+            <button class="btn btn-gold btn-block" type="submit">Send me the P5 Starter Guide</button>
+            <p class="form-note" data-notify-msg hidden></p>
+            <p class="form-note">Free. No noise. Unsubscribe at any time.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. TESTIMONIALS -->
+  <section class="section section--ivory">
+    <div class="wrap narrow">
+      <div class="section-head is-centered">
+        <p class="eyebrow is-centered">In their words</p>
+        <h2>Customer stories</h2>
+      </div>
+      <div class="testimonial-note">
+        Customer testimonials will appear here as they are collected and verified. Nothing is published until it is real.
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
   <section class="cta-band">
     <div class="wrap narrow">
       <p class="eyebrow is-centered on-dark">The door is open</p>
       <h2>Everything you need, under one gilded roof.</h2>
       <p class="lede">Explore the collections, or begin with a conversation.</p>
       <div class="hero-cta">
-        <a class="btn btn-gold" href="digital-products.html">Start shopping</a>
+        <a class="btn btn-gold" href="#collections">Shop the Collections</a>
         <a class="btn btn-ghost-light" href="booking.html">Book a session</a>
       </div>
     </div>
@@ -264,37 +292,35 @@
       <div>
         <a class="brand" href="index.html">
           <span class="brand-mark" aria-hidden="true">W</span>
-          <span class="brand-txt">
-            <span class="brand-name">Wraggs2Riches™</span>
-            <span class="brand-sub">Digital Market</span>
-          </span>
+          <span class="brand-txt"><span class="brand-name">Wraggs2Riches™</span><span class="brand-sub">Digital Market</span></span>
         </a>
         <p class="ftr-blurb">A curated luxury digital marketplace for creators, educators and anyone building a bolder version of themselves.</p>
       </div>
       <div>
-        <h4>The Market</h4>
+        <h4>Shop Collections</h4>
         <ul>
           <li><a href="digital-products.html">Digital Products</a></li>
           <li><a href="ai-creator-tools.html">AI Creator Tools</a></li>
           <li><a href="online-courses.html">Online Courses</a></li>
+          <li><a href="community-memberships.html">Community Memberships</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>More Collections</h4>
+        <ul>
+          <li><a href="fashion-confidence.html">Fashion &amp; Confidence</a></li>
+          <li><a href="educator-resources.html">Educator Resources</a></li>
           <li><a href="premium-bundles.html">Premium Bundles</a></li>
+          <li><a href="booking.html">Booking Services</a></li>
         </ul>
       </div>
       <div>
         <h4>The House</h4>
         <ul>
-          <li><a href="community-memberships.html">Community Memberships</a></li>
-          <li><a href="fashion-confidence.html">Fashion &amp; Confidence</a></li>
-          <li><a href="educator-resources.html">Educator Resources</a></li>
-          <li><a href="booking.html">Booking Services</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Enquiries</h4>
-        <ul>
+          <li><a href="about.html">About the Founder</a></li>
+          <li><a href="free-resources.html">Free Resources</a></li>
+          <li><a href="booking.html">Contact &amp; Booking</a></li>
           <li><a href="mailto:hello@wraggs2riches.com">hello@wraggs2riches.com</a></li>
-          <li><a href="#notify">Join the list</a></li>
-          <li><a href="booking.html#request">Request a booking</a></li>
         </ul>
       </div>
     </div>
@@ -307,6 +333,51 @@
 
 <script src="assets/js/catalog.js"></script>
 <script src="assets/js/site.js"></script>
-<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+<script src="assets/js/collections.js"></script>
+<script>
+(function(){var y=document.getElementById('yr');if(y)y.textContent=new Date().getFullYear();})();
+
+/* Interactive AI prompt builder — composes a real, usable prompt client-side */
+(function () {
+  var form = document.getElementById('aiForm');
+  var out = document.getElementById('aiOutput');
+  var copyBtn = document.getElementById('aiCopy');
+  if (!form || !out) return;
+
+  function build() {
+    var goal = document.getElementById('ai-goal').value;
+    var tone = document.getElementById('ai-tone').value;
+    var audience = (document.getElementById('ai-audience').value || 'my audience').trim();
+
+    return 'You are a senior brand writer for Wraggs2Riches™, a luxury digital marketplace.\n\n' +
+      'TASK: Write ' + goal + '.\n' +
+      'AUDIENCE: ' + audience + '.\n' +
+      'TONE: ' + tone + '.\n\n' +
+      'CONSTRAINTS:\n' +
+      '• Lead with the benefit, not the feature.\n' +
+      '• Keep sentences short and confident. No filler, no clichés.\n' +
+      '• Never invent statistics, prices, testimonials or guarantees.\n' +
+      '• Sound like a woman who refuses to shrink — warm, certain, unhurried.\n\n' +
+      'OUTPUT: Three variations, each under 80 words, labelled A, B and C.';
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    out.textContent = build();
+  });
+
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function () {
+      var text = out.textContent || '';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () {
+          copyBtn.textContent = 'Copied';
+          setTimeout(function () { copyBtn.textContent = 'Copy prompt'; }, 1800);
+        }).catch(function () {});
+      }
+    });
+  }
+})();
+</script>
 </body>
 </html>
