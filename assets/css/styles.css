@@ -655,3 +655,13 @@ p:last-child{margin-bottom:0}
   *,*::before,*::after{animation-duration:.001ms !important;transition-duration:.001ms !important}
   html{scroll-behavior:auto}
 }
+/* Hero framing — keep faces in view */
+.hero::before{background-position:center 26%}
+.product-media img{object-position:center 26%}
+.split-media img{object-position:center 26%}
+
+@media (max-width:640px){
+  .hero::before{background-position:center 20%}
+  .product-media img{object-position:center 20%}
+  .split-media img{object-position:center 20%}
+}
