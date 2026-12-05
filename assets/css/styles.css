@@ -929,3 +929,5 @@ p:last-child{margin-bottom:0}
   .product-media img{object-position:center 20%}
   .split-media img{object-position:center 20%}
 }
+.hero::before{background-position:center top !important}
+.product-media img,.split-media img,.founder-media img{object-position:center top !important}
