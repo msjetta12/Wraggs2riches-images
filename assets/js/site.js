@@ -272,7 +272,7 @@
     var modal = el("div", { class: "modal", id: "checkoutModal", role: "dialog", "aria-modal": "true", "aria-label": "Checkout" });
     var live = !!CONFIG.CHECKOUT_ENDPOINT;
     modal.innerHTML =
-      '<div class="scrim is-open" data-close-checkout style="position:absolute;inset:0;z-index:1"></div>' +
+   
       '<div class="modal-card">' +
         '<button class="modal-close" type="button" data-close-checkout aria-label="Close checkout">✕</button>' +
         "<h3>Secure Checkout</h3>" +
