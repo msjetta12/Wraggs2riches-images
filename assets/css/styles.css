@@ -665,3 +665,7 @@ p:last-child{margin-bottom:0}
   .product-media img{object-position:center 20%}
   .split-media img{object-position:center 20%}
 }
+/* Per-page hero framing */
+body[data-page="digital-products"] .hero::before{background-position:center 12%}
+body[data-page="premium-bundles"] .hero::before{background-position:center 12%}
+body[data-page="online-courses"] .hero::before{background-position:center 18%}
