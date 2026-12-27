@@ -121,8 +121,76 @@ window.W2R_CATALOG = {
     }
   ],
   "ai-creator-tools": [],
-  "online-courses": [],
-  "community-memberships": [],
+  "online-courses": [
+    {
+      id: "course-dress-the-body-you-have",
+      name: "Dress the Body You Have",
+      price: 0,
+      availability: "soon",
+      image: "https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/04-W2R-Academy.jpg",
+      blurb: "Placeholder course: dress your real body with confidence, lesson by lesson. Price spot ready.",
+      badge: "Placeholder",
+      includes: "Placeholder: video lessons and a style workbook. Final list to come.",
+      format: "Online course, learn at your own pace"
+    },
+    {
+      id: "course-create-with-ai-starter",
+      name: "Create With AI: Starter Course",
+      price: 0,
+      availability: "soon",
+      image: "https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/03-AI-Creator-Lab.jpg",
+      blurb: "Placeholder course: your first AI prompts, images and content, step by step. Price spot ready.",
+      badge: "Placeholder",
+      includes: "Placeholder: video lessons and prompt templates. Final list to come.",
+      format: "Online course, learn at your own pace"
+    },
+    {
+      id: "course-legacy-leadership-educators",
+      name: "Legacy Leadership for Educators",
+      price: 0,
+      availability: "soon",
+      image: "https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/07-The-Educator-Kit.jpg",
+      blurb: "Placeholder course: lead your classroom and campus with clarity and care. Price spot ready.",
+      badge: "Placeholder",
+      includes: "Placeholder: video lessons and leadership tools. Final list to come.",
+      format: "Online course, learn at your own pace"
+    }
+  ],
+  "community-memberships": [
+    {
+      id: "collective-starter-tier",
+      name: "The Collective: Starter Tier",
+      price: 0,
+      availability: "soon",
+      image: "https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/05-W2R-Collective.jpg",
+      blurb: "Placeholder tier: start here. Community access and monthly resources. Price spot ready.",
+      badge: "Placeholder",
+      includes: "Placeholder: member community, one live session a month, resource library. Final list to come.",
+      format: "Monthly membership"
+    },
+    {
+      id: "collective-legacy-tier",
+      name: "The Collective: Legacy Tier",
+      price: 0,
+      availability: "soon",
+      image: "https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/09-W2R-Executive-Suite.jpg",
+      blurb: "Placeholder tier: everything in Starter, plus more teaching and support. Price spot ready.",
+      badge: "Placeholder",
+      includes: "Placeholder: everything in Starter, two live sessions a month, early access to new products. Final list to come.",
+      format: "Monthly membership"
+    },
+    {
+      id: "collective-inner-circle-tier",
+      name: "The Collective: Inner Circle Tier",
+      price: 0,
+      availability: "soon",
+      image: "https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/01-Homepage.jpg",
+      blurb: "Placeholder tier: the closest circle. Direct time with Dr. Jetta. Price spot ready.",
+      badge: "Placeholder",
+      includes: "Placeholder: everything in Legacy, a monthly small group call, priority booking. Final list to come.",
+      format: "Monthly membership"
+    }
+  ],
   "fashion-confidence": [],
   "educator-resources": [],
   "premium-bundles": [],
