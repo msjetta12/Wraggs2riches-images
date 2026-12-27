@@ -1006,7 +1006,7 @@ p:last-child{margin-bottom:0}
 
 
 /* ===== FOUNDER FRAME FIX (Dec 27, 2026): frame matches the wide founder picture ===== */
-.founder-media{aspect-ratio:1672/941}
+.founder-media{aspect-ratio:640/941}
 .founder-media img{object-fit:cover;object-position:center center}
 
 
