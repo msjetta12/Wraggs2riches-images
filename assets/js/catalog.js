@@ -18,10 +18,13 @@
 
    Categories map 1:1 to the pages of the site.
 
-   Dec 27, 2026: five PLACEHOLDER products added by request, one in each of
-   five collections, marked availability "soon" so they show as Coming soon
-   and cannot be bought yet. Names, blurbs, prices and images are Marie's
-   to finalise: set a real price and remove the availability line to sell.
+   Dec 27, 2026: eight PLACEHOLDER products sit together in Digital Products
+   as a layout mockup (2 rows of 4 square cards), marked availability "soon"
+   so they show as Coming soon and cannot be bought yet. Each carries demo
+   sizes and colors dropdowns on its product page; keep those only where
+   they apply when real products are loaded. Names, blurbs, prices and
+   images are Marie's to finalise: set a real price and remove the
+   availability line to sell.
    ========================================================================== */
 
 window.W2R_CURRENCY = "USD";
@@ -35,10 +38,10 @@ window.W2R_CATALOG = {
       availability: "soon",
       image: "https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/02-Digital-Market.jpg",
       blurb: "Placeholder: the digital companion to POSITIONED, for women rebuilding after loss. Final details and price to come.",
-      badge: "Placeholder"
-    }
-  ],
-  "ai-creator-tools": [
+      badge: "Placeholder",
+      sizes: ["S", "M", "L", "XL", "2X", "3X", "4X"],
+      colors: ["Black", "Burgundy", "Navy", "Gold"]
+    },
     {
       id: "ai-creator-prompt-pack-vol-1",
       name: "AI Creator Prompt Pack, Vol. 1",
@@ -46,10 +49,10 @@ window.W2R_CATALOG = {
       availability: "soon",
       image: "https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/03-AI-Creator-Lab.jpg",
       blurb: "Placeholder: ready to use prompts for captions, images and content. Final details and price to come.",
-      badge: "Placeholder"
-    }
-  ],
-  "online-courses": [
+      badge: "Placeholder",
+      sizes: ["S", "M", "L", "XL", "2X", "3X", "4X"],
+      colors: ["Black", "Burgundy", "Navy", "Gold"]
+    },
     {
       id: "dress-the-body-you-have",
       name: "Dress the Body You Have",
@@ -57,12 +60,10 @@ window.W2R_CATALOG = {
       availability: "soon",
       image: "https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/04-W2R-Academy.jpg",
       blurb: "Placeholder: the Style Studio course on dressing your real body with confidence. Final details and price to come.",
-      badge: "Placeholder"
-    }
-  ],
-  "community-memberships": [],
-  "fashion-confidence": [],
-  "educator-resources": [
+      badge: "Placeholder",
+      sizes: ["S", "M", "L", "XL", "2X", "3X", "4X"],
+      colors: ["Black", "Burgundy", "Navy", "Gold"]
+    },
     {
       id: "educator-kit-leadership-pack",
       name: "The Educator Kit: Leadership Pack",
@@ -70,10 +71,10 @@ window.W2R_CATALOG = {
       availability: "soon",
       image: "https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/07-The-Educator-Kit.jpg",
       blurb: "Placeholder: practical tools for educators leading with clarity and care. Final details and price to come.",
-      badge: "Placeholder"
-    }
-  ],
-  "premium-bundles": [
+      badge: "Placeholder",
+      sizes: ["S", "M", "L", "XL", "2X", "3X", "4X"],
+      colors: ["Black", "Burgundy", "Navy", "Gold"]
+    },
     {
       id: "legacy-builder-bundle",
       name: "The Legacy Builder Bundle",
@@ -81,8 +82,49 @@ window.W2R_CATALOG = {
       availability: "soon",
       image: "https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/08-W2R-Vault.jpg",
       blurb: "Placeholder: a bundled set of Wraggs2Riches guides and tools in one place. Final details and price to come.",
-      badge: "Placeholder"
+      badge: "Placeholder",
+      sizes: ["S", "M", "L", "XL", "2X", "3X", "4X"],
+      colors: ["Black", "Burgundy", "Navy", "Gold"]
+    },
+    {
+      id: "becoming-her-workbook",
+      name: "Becoming Her: Women of the Bible Workbook",
+      price: 0,
+      availability: "soon",
+      image: "https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/05-W2R-Collective.jpg",
+      blurb: "Placeholder: the 12 week workbook for the Becoming Her Bible study. Final details and price to come.",
+      badge: "Placeholder",
+      sizes: ["S", "M", "L", "XL", "2X", "3X", "4X"],
+      colors: ["Black", "Burgundy", "Navy", "Gold"]
+    },
+    {
+      id: "refuse-to-shrink-journal",
+      name: "Refuse To Shrink Journal",
+      price: 0,
+      availability: "soon",
+      image: "https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/06-Refuse-To-Shrink.jpg",
+      blurb: "Placeholder: a guided journal for women who refuse to shrink. Final details and price to come.",
+      badge: "Placeholder",
+      sizes: ["S", "M", "L", "XL", "2X", "3X", "4X"],
+      colors: ["Black", "Burgundy", "Navy", "Gold"]
+    },
+    {
+      id: "p5-playbook",
+      name: "The P5 Playbook",
+      price: 0,
+      availability: "soon",
+      image: "https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/01-Homepage.jpg",
+      blurb: "Placeholder: Pain, Purpose, Profit, Position, Pour. The full P5 framework in one playbook. Final details and price to come.",
+      badge: "Placeholder",
+      sizes: ["S", "M", "L", "XL", "2X", "3X", "4X"],
+      colors: ["Black", "Burgundy", "Navy", "Gold"]
     }
   ],
+  "ai-creator-tools": [],
+  "online-courses": [],
+  "community-memberships": [],
+  "fashion-confidence": [],
+  "educator-resources": [],
+  "premium-bundles": [],
   "booking-services": []
 };
