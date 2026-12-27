@@ -972,3 +972,31 @@ p:last-child{margin-bottom:0}
   .hero::after{height:52vh}
   .hero h1{font-size:1.7rem}
 }
+
+
+/* ===== HERO FIX v2 (Dec 26, 2026): whole picture, no cropping ===== */
+.hero::before{
+  height:auto;
+  aspect-ratio:16/9;
+}
+.hero::after{
+  height:auto;
+  aspect-ratio:16/9;
+}
+.hero[style*="01-Homepage"]::before,.hero[style*="01-Homepage"]::after,
+.hero[style*="03-AI-Creator-Lab"]::before,.hero[style*="03-AI-Creator-Lab"]::after,
+.hero[style*="09-W2R-Executive-Suite"]::before,.hero[style*="09-W2R-Executive-Suite"]::after{
+  aspect-ratio:1672/941;
+}
+.hero[style*="02-Digital-Market"]::before,.hero[style*="02-Digital-Market"]::after,
+.hero[style*="04-W2R-Academy"]::before,.hero[style*="04-W2R-Academy"]::after,
+.hero[style*="05-W2R-Collective"]::before,.hero[style*="05-W2R-Collective"]::after,
+.hero[style*="06-Refuse-To-Shrink"]::before,.hero[style*="06-Refuse-To-Shrink"]::after,
+.hero[style*="07-The-Educator-Kit"]::before,.hero[style*="07-The-Educator-Kit"]::after,
+.hero[style*="08-W2R-Vault"]::before,.hero[style*="08-W2R-Vault"]::after{
+  aspect-ratio:3/2;
+}
+@media (max-width:640px){
+  .hero::before{height:auto}
+  .hero::after{height:auto}
+}
