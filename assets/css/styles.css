@@ -138,6 +138,8 @@ p:last-child{margin-bottom:0}
   width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:var(--gutter);
 }
 .brand{display:flex;align-items:center;gap:.7rem;flex:none}
+
+
 .brand-mark{
   width:38px;height:38px;flex:none;border-radius:50%;
   background:var(--gold-grad);
@@ -1000,3 +1002,12 @@ p:last-child{margin-bottom:0}
   .hero::before{height:auto}
   .hero::after{height:auto}
 }
+
+
+
+/* ===== FOUNDER FRAME FIX (Dec 27, 2026): frame matches the wide founder picture ===== */
+.founder-media{aspect-ratio:1672/941}
+.founder-media img{object-fit:cover;object-position:center center}
+
+
+
