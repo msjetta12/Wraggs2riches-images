@@ -350,7 +350,7 @@
             '<p class="eyebrow">' + esc((window.W2R_COLLECTIONS[p.category] || {}).title || p.category) + "</p>" +
             "<h1>" + esc(p.name) + "</h1>" +
             (p.blurb ? '<p class="lede">' + esc(p.blurb) + "</p>" : "") +
-            '<div class="product-detail-price">' + (soon ? "Coming soon" : esc(price)) + "</div>" +
+            '<div class="product-detail-price">' + (soon && !p.price ? "Coming soon" : esc(price)) + "</div>" +
            (p.sizes ? '<p><label>Size<br><select id="pdSize">' + p.sizes.map(function (s) { return '<option>' + esc(s) + '</option>'; }).join("") + '</select></label></p>' : "") +
            (p.colors ? '<p><label>Color<br><select id="pdColor">' + p.colors.map(function (c) { return '<option>' + esc(c) + '</option>'; }).join("") + '</select></label></p>' : "") +
             (soon
