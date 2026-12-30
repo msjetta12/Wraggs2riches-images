@@ -118,7 +118,18 @@ window.W2R_CATALOG = {
       badge: "Placeholder",
       sizes: ["S", "M", "L", "XL", "2X", "3X", "4X"],
       colors: ["Black", "Burgundy", "Navy", "Gold"]
-    }
+    },
+
+     {
+        id: "fashion-unlocked",
+        name: "Fashion Unlocked: The Plus Size Brand Guide",
+        price: 29.99,
+        availability: "soon",
+        image: "https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/fashion-unlocked-mockup.webp",
+        blurb: "200+ plus size brands organized by style, with size ranges, price points, and why each brand works. By Dr. Georgetta Wraggs.",
+        badge: "New"
+     }
+     
   ],
   "ai-creator-tools": [],
   "online-courses": [
