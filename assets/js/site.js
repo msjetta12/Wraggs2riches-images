@@ -554,7 +554,7 @@
         "<h3>" + esc(p.name) + "</h3>" +
         (p.blurb ? "<p>" + esc(p.blurb) + "</p>" : "") +
         '<div class="product-foot">' +
-          '<span class="price">' + (soon ? "—" : money(p.price, p.currency)) + "</span>" + action +
+          '<span class="price">' + (soon && !p.price ? "—" : money(p.price, p.currency)) + "</span>" + action +
         "</div>" +
         '<a class="product-link" href="product.html?id=' + encodeURIComponent(p.id) + '">View details →</a>' +
       "</div></article>";
