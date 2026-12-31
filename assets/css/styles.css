@@ -1018,3 +1018,9 @@ p:last-child{margin-bottom:0}
 .grid[data-catalog]{grid-template-columns:repeat(4,1fr)}
 @media (max-width:900px){.grid[data-catalog]{grid-template-columns:repeat(2,1fr)}}
 
+
+
+/* ===== PRODUCT VIDEO (Dec 30, 2026): optional video on the product page ===== */
+.product-detail-media:has(video){aspect-ratio:auto}
+.product-detail-media:has(video) img{height:auto}
+.product-detail-video{width:100%;height:auto;display:block}
