@@ -177,6 +177,18 @@ window.W2R_CATALOG = {
         blurb: "Ten live sessions that take you from a story idea to a finished Episode 1 of your own AI microdrama series, without showing your face. Includes the Microdrama Series Studio, student workbook, and session graphics. Founding cohort $147 (full price $297). Taught live by Dr. Georgetta Wraggs.",
         includes: "Microdrama Series Studio, student workbook, and session graphics",
         format: "Online course, ten live sessions"
+     },
+     {
+              id: "ai-music-video",
+        name: "Creating Your AI Music and Video",
+        price: 247,
+        availability: "soon",
+        badge: "New",
+        image: "https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/ai-music-video-mockup.webp",
+        video: "https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/ai-music-video-ad-final.mp4",
+        blurb: "Eight live sessions that take you from an artist idea to a finished, released song and its music video. Build your AI artist, write the song, make the music, film the video, and promote the release on a seven-day plan. Founding cohort $127 (full price $247). Taught live by Dr. Georgetta Wraggs.",
+        includes: "Student workbook, session graphics, and the seven-day promotion plan",
+        format: "Online course, eight live sessions"
      }
   ],
   "community-memberships": [
