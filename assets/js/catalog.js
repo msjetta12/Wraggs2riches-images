@@ -165,7 +165,19 @@ window.W2R_CATALOG = {
       badge: "Placeholder",
       includes: "Placeholder: video lessons and leadership tools. Final list to come.",
       format: "Online course, learn at your own pace"
-    }
+    },
+     {
+        id: "microdrama-masterclass",
+        name: "The Microdrama Masterclass",
+        price: 297,
+        availability: "soon",
+        badge: "New",
+        image: "https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/microdrama-masterclass-mockup.webp",
+        video: "https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/microdrama-masterclass-ad-final.mp4",
+        blurb: "Ten live sessions that take you from a story idea to a finished Episode 1 of your own AI microdrama series, without showing your face. Includes the Microdrama Series Studio, student workbook, and session graphics. Founding cohort $147 (full price $297). Taught live by Dr. Georgetta Wraggs.",
+        includes: "Microdrama Series Studio, student workbook, and session graphics",
+        format: "Online course, ten live sessions"
+     }
   ],
   "community-memberships": [
     {
