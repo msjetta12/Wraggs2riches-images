@@ -345,6 +345,7 @@
         '<div class="product-detail">' +
           '<div class="product-detail-media">' +
             (p.image ? '<img src="' + esc(p.image) + '" alt="' + esc(p.name) + '">' : "") +
+       (p.video ? '<video class="product-detail-video" controls preload="metadata" poster="' + esc(p.image || "") + '"><source src="' + esc(p.video) + '" type="video/mp4"></video>' : "") +
           "</div>" +
           "<div>" +
             '<p class="eyebrow">' + esc((window.W2R_COLLECTIONS[p.category] || {}).title || p.category) + "</p>" +
