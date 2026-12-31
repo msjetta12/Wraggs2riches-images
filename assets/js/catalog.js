@@ -129,7 +129,18 @@ window.W2R_CATALOG = {
         blurb: "200+ plus size brands organized by style, with size ranges, price points, and why each brand works. By Dr. Georgetta Wraggs.",
         badge: "New"
      }
-     
+     ,
+     {
+        id: "posing-guide",
+        name: "The Posing Guide",
+        price: 19.99,
+        availability: "soon",
+        badge: "New",
+        image: "https://raw.githubusercontent.com/msjetta12/Wraggs2Riches-images/main/posing-guide-mockup.webp",
+        blurb: "Photos that love you back. Dr. G teaches plus size women how to pose with confidence: find your angles, posture before pose, hands with a job, legs and feet that look natural, the three-quarter turn, mirror and phone photos, and sitting poses that work everywhere, even in the car. Launch price $14.99 (full price $19.99).",
+        includes: "The complete posing system in eight lessons, with practice poses to try in your own mirror",
+        format: "Digital guide (PDF)"
+     }
   ],
   "ai-creator-tools": [],
   "online-courses": [
