@@ -235,7 +235,19 @@ window.W2R_CATALOG = {
       badge: "Placeholder",
       includes: "Placeholder: everything in Legacy, a monthly small group call, priority booking. Final list to come.",
       format: "Monthly membership"
-    }
+    },
+     {
+            id: "wraggs2riches-collective",
+                name: "The Wraggs2Riches Collective",
+            price: 37,
+            availability: "soon",
+            image: "https://raw.githubusercontent.com/msjetta12/Wraggs2riches-images/main/collective-banner.webp",
+            blurb: "Where Confidence Meets Curves. The Collective is Marie's fashion and confidence sisterhood, and the community itself is free to join. Inside, the Inner Circle Founding Queens tier is $37/month at founding launch: weekly Queen's Table, Build Her Empire Lab, AI for Her, and Queens Connect sessions, plus a quarterly Refuse To Shrink masterclass. Founding intake is limited to 25 to 50 members. The Legacy Table mastermind comes later.",
+            badge: "New",
+            includes: "Free community access, with the Inner Circle Founding Queens tier at $37/month",
+            format: "Online community on Skool"
+     }
+        
   ],
   "fashion-confidence": [],
   "educator-resources": [],
